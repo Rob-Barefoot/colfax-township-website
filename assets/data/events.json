@@ -214,6 +214,172 @@
     "type": "meeting",
     "location": "Township Hall",
     "description": "Truth in Taxation hearing, immediately followed by the regular Township Board meeting. Public welcome.",
+    "minutes": [
+      {
+        "title": "Regular Board Meeting Minutes",
+        "link": "documents/meeting-minutes/board/2026/11-4-2026-board-minutes.pdf"
+      },
+      {
+        "title": "Truth in Taxation Hearing Minutes",
+        "link": "documents/meeting-minutes/board/2026/11-4-2026-truth-in-taxation.pdf"
+      }
+    ],
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 36,
+    "title": "Township Board Meeting",
+    "date": "2027-01-05",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 37,
+    "title": "Township Board Meeting",
+    "date": "2027-02-02",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 38,
+    "title": "Township Board Meeting",
+    "date": "2027-03-09",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting, held on the second Tuesday in March. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 39,
+    "title": "Township Board Meeting",
+    "date": "2027-04-06",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 40,
+    "title": "Township Board Meeting",
+    "date": "2027-05-04",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 41,
+    "title": "Township Board Meeting",
+    "date": "2027-06-01",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 42,
+    "title": "Township Board Meeting",
+    "date": "2027-07-06",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 43,
+    "title": "Township Board Meeting",
+    "date": "2027-08-03",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 44,
+    "title": "Township Board Meeting",
+    "date": "2027-09-07",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 45,
+    "title": "Township Board Meeting",
+    "date": "2027-10-05",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 46,
+    "title": "Township Board Meeting",
+    "date": "2027-11-02",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
+    "contact": {
+      "name": "Township Clerk",
+      "email": "jonimgerard80@yahoo.com"
+    }
+  },
+  {
+    "id": 47,
+    "title": "Township Board Meeting",
+    "date": "2027-12-07",
+    "time": "7:00 PM",
+    "type": "meeting",
+    "location": "Township Hall",
+    "description": "Regular monthly board meeting. Public welcome.",
     "contact": {
       "name": "Township Clerk",
       "email": "jonimgerard80@yahoo.com"

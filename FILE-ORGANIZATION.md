@@ -93,6 +93,9 @@ When adding events to `assets/data/events.json`, you can include these fields:
 - `description` - Brief description of the event
 - `link` - Internal website link (like "meetings.html")
 - `url` - External website link (opens in new tab)
+- `minutes` - Meeting minutes links shown in the event list and calendar popup:
+  - `title` - Descriptive document link text
+  - `link` - PDF path relative to the website root (for example, `documents/meeting-minutes/board/2026/11-4-2026-board-minutes.pdf`)
 - `contact` - Contact information object:
   - `name` - Contact person or department name
   - `email` - Email address (becomes clickable mailto link)

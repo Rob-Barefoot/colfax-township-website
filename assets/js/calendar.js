@@ -34,6 +34,14 @@ class TownshipCalendar {
         return this.events.filter(event => event.date === dateString);
     }
 
+    renderMinutesLinks(event) {
+        return (event.minutes || []).map(minutes => {
+            const link = window.location.pathname.includes('/community/') ?
+                `../${minutes.link}` : minutes.link;
+            return `<p><a href="${link}" target="_blank" rel="noopener noreferrer">${minutes.title}<span class="sr-only"> (opens in new window)</span></a></p>`;
+        }).join('');
+    }
+
     renderCalendar() {
         const calendar = document.getElementById('calendar');
         const monthYear = document.getElementById('month-year');
@@ -201,6 +209,7 @@ class TownshipCalendar {
             if (links.length > 0) {
                 eventHTML += `<p>${links.join(' | ')}</p>`;
             }
+            eventHTML += this.renderMinutesLinks(event);
             
             // Add contact information
             if (event.contact) {
@@ -282,6 +291,7 @@ class TownshipCalendar {
                     ${event.time ? `<p><strong>Time:</strong> ${event.time}</p>` : ''}
                     ${event.location ? `<p><strong>Location:</strong> ${event.location}</p>` : ''}
                     ${event.description ? `<p>${event.description}</p>` : ''}
+                    ${this.renderMinutesLinks(event)}
                     ${event.contact && event.contact.email ? `<p><strong>Contact:</strong> <a href="mailto:${event.contact.email}">${event.contact.name || event.contact.email}</a></p>` : ''}
                 </div>
             `;
