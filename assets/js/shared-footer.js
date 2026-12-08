@@ -2,6 +2,15 @@
 // Loads the shared footer component on page load
 
 document.addEventListener('DOMContentLoaded', function() {
+    const analyticsScript = document.createElement('script');
+    analyticsScript.dataset.goatcounter = 'https://colfaxtownship.goatcounter.com/count';
+    analyticsScript.async = true;
+    analyticsScript.src = 'https://gc.zgo.at/count.js';
+    analyticsScript.addEventListener('error', () => {
+        console.error('Error loading GoatCounter analytics');
+    });
+    document.head.appendChild(analyticsScript);
+
     const footerPlaceholder = document.getElementById('footer-placeholder');
     if (footerPlaceholder) {
         // Determine the correct path to footer.html based on current page location

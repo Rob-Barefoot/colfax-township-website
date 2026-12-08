@@ -222,6 +222,10 @@ git push
 
 ## 🔧 Troubleshooting
 
+### Website Analytics
+
+GoatCounter analytics loads on every page through `assets/js/shared-footer.js`, independently of the footer request. The script uses the `https://colfaxtownship.goatcounter.com/count` endpoint. View statistics by signing in at [colfaxtownship.goatcounter.com](https://colfaxtownship.goatcounter.com).
+
 ### Common Issues:
 1. **Images not loading:** Check file paths and ensure no spaces in filenames
 2. **Gallery not working:** Ensure JavaScript modal code is present at bottom of page
